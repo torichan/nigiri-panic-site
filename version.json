@@ -3,12 +3,12 @@
   "note": "オンラインに入る前の確認(アプリが GET で読むだけ)。運用は docs/release/version-check.md。format は 1 のまま変えない。",
   "online": {
     "protocolMin": 26,
-    "protocolMax": 26
+    "protocolMax": 27
   },
   "hostPass": "free",
   "latestBuild": {
-    "ios": 53,
-    "android": 5300
+    "ios": 58,
+    "android": 5801
   },
   "store": {
     "ios": "https://apps.apple.com/app/id6797676852",
